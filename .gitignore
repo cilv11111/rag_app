@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# 环境与密钥
+.env
+.env.*
+
+# 运行时产物
+logs/
+output/
+temp-files/
+
+# 手册语料（体积大，本地按需放入，不入库）
+doc/
+
+# 前端
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE
+.idea/
+.vscode/
+*.iml
